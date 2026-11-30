@@ -1,0 +1,16 @@
+# Changes here will be overwritten by Copier; never edit this file by hand (use `sk update`).
+_commit: 9c4d2d9
+_src_path: /home/administrator/Documents/code/prj_skeleton
+author: the sk-ta-java authors
+build_tool: maven
+description: 'sk-ta-java: generated from the skeletons catalog'
+java_group: com.example
+licence: MIT
+package_name: sk_ta_java
+port_base: 14000
+project_name: sk-ta-java
+project_slug: sk-ta-java
+ta_cucumber: false
+target_url: http://127.0.0.1:14100
+template: ta-java
+
